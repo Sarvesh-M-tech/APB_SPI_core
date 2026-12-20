@@ -1,6 +1,6 @@
 # APB SPI Core
 
-A synthesizable **SPI Master controller with an AMBA APB slave interface**, written in [Verilog / SystemVerilog]. A processor can configure and control SPI transfers through memory-mapped registers over the APB bus.
+A synthesizable **SPI Master controller with an AMBA APB slave interface**, written in [Verilog]. A processor can configure and control SPI transfers through memory-mapped registers over the APB bus.
 
 ## Features
 
