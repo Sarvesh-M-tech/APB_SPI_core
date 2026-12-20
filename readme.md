@@ -7,7 +7,7 @@ A synthesizable **SPI Master controller with an AMBA APB slave interface**, writ
 - AMBA APB slave interface (PSEL, PENABLE, PWRITE, PADDR, PWDATA, PRDATA, PREADY)
 - SPI master supporting all four modes (CPOL/CPHA = 0/1)
 - Programmable clock divider for SCLK
-- Configurable data width ([8/16/32] bits)
+- Configurable data width ([8]) bits)
 - [TX/RX FIFO, if implemented]
 - [Interrupt on transfer complete, if implemented]
 - Self-checking testbench
