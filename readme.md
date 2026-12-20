@@ -70,7 +70,8 @@ The testbench prints PASS/FAIL at the end of simulation.
 
 ## Simulation Results
 
-![Waveform](docs/waveform.png)
+![Waveform](<img width="1920" height="1200" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/53a7c4ba-0d20-4b34-91b9-2f3f3d763ace" />)
+
 
 ## Tools Used
 
